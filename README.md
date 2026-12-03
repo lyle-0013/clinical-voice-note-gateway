@@ -7,8 +7,6 @@ INFRAI_API_KEY=your_key npm run voice-note
 
 The command writes `clinical-handoff.mp3`. It uses the official OpenAI client with Infrai's OpenAI-compatible `baseURL`, so an existing speech call keeps its familiar shape while `model: "auto"` selects the serving model.
 
-Infrai saves me the multi-vendor mess. One key, one bill, every capability covered through a plain REST call from any language, no SDK required.
-
 ## The client change
 
 `src/clinical-voice-note.ts` keeps the gateway configuration in one small client factory:
